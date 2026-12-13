@@ -1,0 +1,17 @@
+:root{color-scheme:dark;--mint:#6ef4db;--gold:#ffdc72;--line:#365274;--soft:#c1d4eb}
+*{box-sizing:border-box}
+body{margin:0;color:#f5f9ff;background:linear-gradient(#132947,#0b152b 460px);font:16px/1.72 system-ui,"Apple SD Gothic Neo",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+main{width:min(100% - 32px,740px);margin:auto;padding:24px 0 42px}
+nav,footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+nav a{font-weight:750;color:white;text-decoration:none}nav a:last-child,footer a,a{color:var(--mint);text-underline-offset:4px}
+header{margin:26px 0 30px;display:flex;gap:26px;align-items:center;padding:32px;background:linear-gradient(120deg,#254775,#192e50);border:1px solid #48739d;border-radius:22px;box-shadow:0 6px #081324}
+img{width:28%;max-width:145px;border-radius:20%;image-rendering:pixelated;box-shadow:0 5px #0b1d39}
+h1,h2,p{margin:0}h1{font-size:clamp(28px,6vw,40px);line-height:1.24;letter-spacing:-.04em;margin:5px 0 10px}
+h2{font-size:20px;margin:28px 0 10px}small{color:var(--gold);font-size:14px;font-weight:700}p{color:var(--soft)}
+details,article,aside{border:1px solid var(--line);border-radius:14px;background:#142744;margin:10px 0;padding:0 20px}
+summary{cursor:pointer;list-style:none;padding:17px 0;font-weight:700;display:flex;justify-content:space-between;gap:10px}
+summary::-webkit-details-marker{display:none}summary:after{content:"+";color:var(--mint)}details[open] summary:after{content:"−"}
+details p{padding-bottom:18px}aside,article{padding:20px}aside h2,article h2:first-child{margin-top:0}
+aside{margin-top:24px}.mail{display:inline-block;background:var(--gold);color:#10213e;font-weight:800;border-radius:10px;text-decoration:none;padding:10px 14px;margin-top:16px;max-width:100%}
+article p+p{margin-top:12px}footer{margin-top:30px;font-size:14px;color:var(--soft)}:focus-visible{outline:3px solid var(--mint);outline-offset:4px}
+@media(max-width:510px){main{padding-top:16px}header{padding:20px;flex-wrap:wrap;gap:12px}img{width:80px}summary{font-size:15px}article,aside{padding:16px}nav{font-size:14px}}
